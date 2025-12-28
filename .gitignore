@@ -1,0 +1,57 @@
+# ----------------------------
+# Python cache / compiled
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ----------------------------
+# Virtual environments
+# ----------------------------
+.venv/
+venv/
+ENV/
+.env
+
+# ----------------------------
+# OS / Editor
+# ----------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# ----------------------------
+# Training artifacts (generated)
+# ----------------------------
+artifacts/
+submissions/
+logs/
+*.log
+
+# ----------------------------
+# Processed caches / model files (generated)
+# ----------------------------
+data/processed/
+data/splits/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# ----------------------------
+# CSV datasets (do not upload)
+# ----------------------------
+*.csv
+
+# ----------------------------
+# Keep these important folders/files tracked
+# ----------------------------
+!README.md
+!requirements.txt
+!src/
+!notebooks/
+!data/raw/
